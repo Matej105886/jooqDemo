@@ -1,0 +1,9 @@
+#application.yml
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/jooqDatabase
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  liquibase:
+    change-log: classpath:db/migrations/db.changelog-master.yml
